@@ -8,7 +8,7 @@ SQL Parser for Oracle
 
 ## Requirements
 
-Ruby 3.2 or later (CI runs on 3.2, 3.3, 3.4 and 4.0). The gem itself does not
+Ruby 3.2 or later (CI runs on 3.2, 3.3, 3.4, 4.0 and 4.1). The gem itself does not
 need an Oracle client; only the connection tests described under
 [Development](#development) do.
 
