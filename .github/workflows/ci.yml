@@ -50,7 +50,7 @@ jobs:
       # Authenticates with GitHub OIDC (public repository), so no upload token is needed.
       - name: Upload coverage to Codecov
         if: matrix.ruby == '3.4'
-        uses: codecov/codecov-action@v7.1.1
+        uses: codecov/codecov-action@v7.2.0
         with:
           files: coverage/coverage.xml
           flags: unit
@@ -126,7 +126,7 @@ jobs:
 
       - name: Upload coverage to Codecov
         if: matrix.gemfile == 'adapter_8'
-        uses: codecov/codecov-action@v7.1.1
+        uses: codecov/codecov-action@v7.2.0
         with:
           files: coverage/coverage.xml
           flags: adapter
